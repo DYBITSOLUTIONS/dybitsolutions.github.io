@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instalar BMO</title>
+<meta name="robots" content="noindex">
+<style>
+  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#0B1F24;color:#EAF6F4;display:flex;min-height:100vh;align-items:center;justify-content:center}
+  main{max-width:520px;padding:32px 24px;text-align:center}
+  h1{font-size:30px;margin:0 0 12px}
+  p{font-size:18px;line-height:1.5;color:#B8D3CF;margin:0 0 24px}
+  a.boton{display:inline-block;background:#6FE3C6;color:#0B1F24;text-decoration:none;font-weight:700;font-size:20px;padding:16px 28px;border-radius:14px}
+  ol{text-align:left;font-size:17px;line-height:1.6;color:#B8D3CF;margin:28px auto 0;max-width:420px}
+  .nota{font-size:15px;margin-top:20px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Instalar BMO en tu computadora</h1>
+  <div id="mac">
+    <p>Descarga el instalador y ábrelo con doble clic.</p>
+    <a class="boton" href="https://github.com/DYBITSOLUTIONS/bmo-descarga/releases/latest/download/Instalar-BMO-Mac.zip">Descargar para Mac</a>
+    <ol>
+      <li>Abre el archivo descargado. Aparece «Instalar BMO».</li>
+      <li>La primera vez: clic derecho en «Instalar BMO» → Abrir → Abrir.</li>
+      <li>Cuando la computadora muestre un código, revisa que sea igual al de tu celular y acéptala.</li>
+    </ol>
+  </div>
+  <div id="win" hidden>
+    <p>El instalador para Windows estará listo pronto. Por ahora BMO se instala en una Mac con chip Apple.</p>
+  </div>
+  <div id="otro" hidden>
+    <p>Abre esta página desde la computadora donde vas a instalar BMO (Mac o Windows).</p>
+  </div>
+</main>
+<script>
+  var u = navigator.userAgent;
+  var movil = /iPhone|iPad|Android/i.test(u) && !/Macintosh/.test(u);
+  if (movil) { document.getElementById('mac').hidden = true; document.getElementById('otro').hidden = false; }
+  else if (/Windows/i.test(u)) { document.getElementById('mac').hidden = true; document.getElementById('win').hidden = false; }
+</script>
+</body>
+</html>
